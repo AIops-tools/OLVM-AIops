@@ -1,6 +1,6 @@
 {
   "id": "olvm-aiops",
-  "name": "OLVM AIops",
+  "name": "Oracle Linux Virtualization Manager Operations",
   "description": "Governed OLVM / oVirt 4.5 ops — 18 MCP tools: inventory, health, capacity, diagnosis; audited.",
   "skills": [
     "./skills"

@@ -1,6 +1,6 @@
 <!-- mcp-name: io.github.AIops-tools/olvm-aiops -->
 
-# OLVM AIops
+# Oracle Linux Virtualization Manager Operations
 
 > **Audit availability:** Real writes require a committed `pending` audit row and stop before contacting the platform if storage is unavailable. Reads and previews may continue with a warning; new audit rows store outcome summaries rather than full responses.
 
