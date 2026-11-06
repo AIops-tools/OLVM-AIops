@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.3 — 2026-11-06
+
+- Clarified the searchable display name to identify the supported products. Install IDs and API behavior are unchanged.
+
 ## v0.7.2 — 2026-11-03
 
 ### Fixed

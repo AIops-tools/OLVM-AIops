@@ -2,7 +2,7 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "olvm-aiops",
   "displayName": "Oracle Linux Virtualization Manager Operations",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Governed OLVM / oVirt 4.5 ops — 18 MCP tools: inventory, health, capacity, diagnosis; audited.",
   "author": {
     "name": "Wei Zhou",

@@ -1,6 +1,6 @@
 {
   "name": "@zw008/olvm-aiops",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "description": "Governed OLVM / oVirt 4.5 ops — 18 MCP tools: inventory, health, capacity, diagnosis; audited.",
   "private": true,
   "license": "MIT",
