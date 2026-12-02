@@ -296,7 +296,20 @@ response before testing the explicit `asc` fix. The reporter also observed
 pagination metadata; the model then calculated from the visible subset. Skill
 guidance now uses 20-row pages and forbids totals from clipped results.
 
-`vm_capacity_summary` is **not live-verified**. Unit fakes and a real HTTP client
+**Reporter live verification, 2026-11-05 (Asia/Shanghai):**
+[issue #2 follow-up](https://github.com/AIops-tools/OLVM-AIops/issues/2#issuecomment-6636609189)
+confirms `vm_capacity_summary` on installed **0.7.2** against production
+**OLVM 4.5.5**. Complete scans on two targets returned `complete=true`,
+`incompleteReason=null`, and capacity fields matching internally validated
+inventories. A later query reflected an inventory change. A deliberately small
+page size with `max_pages=1` returned `complete=false`,
+`incompleteReason="page_limit"`, null definitive totals and populated observed
+partial totals. The reporter also confirmed that specialist-skill guidance
+resolved presentation-layer misinterpretation; this is user-reported evidence,
+not a new maintainer-run live test. The follow-up does not separately confirm
+`vm_list` without an explicit search.
+
+Unit fakes and a real HTTP client
 against a local engine stub verify complete pages, missing CPU values, duplicate
 VM IDs, a page cap, host topology and compact output. `complete` means the page
 walk finished and every required metric was available; it does not mean a

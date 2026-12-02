@@ -1,6 +1,8 @@
 # Changelog
 
-## v0.7.3 — 2026-11-06
+## v0.7.3 — 2026-12-02
+
+- Updated verification records with the reporter's production OLVM 4.5.5 checks of complete and page-limited capacity summaries on 0.7.2 (issue #2).
 
 - Clarified the searchable display name to identify the supported products. Install IDs and API behavior are unchanged.
 
