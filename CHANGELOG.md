@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Recorded December 4/9 user validation with explicit environment and scope limits.
+
 ## v0.7.3 — 2026-12-02
 
 - Updated verification records with the reporter's production OLVM 4.5.5 checks of complete and page-limited capacity summaries on 0.7.2 (issue #2).

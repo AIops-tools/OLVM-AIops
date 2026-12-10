@@ -315,3 +315,14 @@ VM IDs, a page cap, host topology and compact output. `complete` means the page
 walk finished and every required metric was available; it does not mean a
 single consistent snapshot. Concurrent create/delete activity and an inventory
 larger than 1000 VMs remain unverified.
+
+## Default VM query confirmed — 2026-12-10
+
+[Reporter confirmation](https://github.com/AIops-tools/OLVM-AIops/issues/2#issuecomment-7553088590)
+records December 4 tests of installed 0.7.3 on production OLVM 4.5.5.
+vm_list(limit=20), without search, returned 20 VMs, page=1, nextPage=2,
+truncated=true and total=null. Page 2 returned another 20 with nextPage=3,
+all IDs present and no overlap. The staged check and deployed default read
+passed. This is a bounded two-page check, not a full inventory scan or a
+concurrent-change consistency test. The original default-query defect is
+confirmed resolved within that scope.
