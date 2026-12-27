@@ -11,7 +11,6 @@ dist/
 build/
 
 # uv
-uv.lock
 
 # Local config / secrets (never commit)
 *.env
@@ -21,3 +20,4 @@ config.yaml
 # OS
 .DS_Store
 .coverage
+ci-results/

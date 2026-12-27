@@ -8,6 +8,8 @@
 
 ## Unreleased
 
+- Add layered PR/push CI, weekly full/compatibility runs, and full release checks with verified wheel artifacts.
+
 - Recorded December 4/9 user validation with explicit environment and scope limits.
 
 ## v0.7.3 — 2026-12-02
