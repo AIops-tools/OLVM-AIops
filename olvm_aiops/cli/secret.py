@@ -13,6 +13,7 @@ from typing import Annotated
 import typer
 
 from olvm_aiops.cli._common import cli_errors, console
+from olvm_aiops.cli._input import secret_input
 from olvm_aiops.config import SECRET_ENV_PREFIX, SECRET_ENV_SUFFIX
 from olvm_aiops.secretstore import (
     SECRETS_FILE,
@@ -39,14 +40,15 @@ def secret_set(
         str | None,
         typer.Option("--value", help="Password (omit to be prompted, hidden)"),
     ] = None,
+    stdin: Annotated[
+        bool, typer.Option("--stdin", help="Read secret from redirected stdin")
+    ] = False,
 ) -> None:
     """Store (or replace) the password for a target — value is read hidden."""
+    value = secret_input(value, from_stdin=stdin)
     password = resolve_master_password(confirm_if_new=True)
     if value is None:
         value = getpass.getpass(f"Password for '{name}' (hidden): ")
-    else:
-        console.print("[yellow]! --value leaves the password in shell history and the "
-                      "process list; omit it to be prompted instead.[/]")
     store = SecretStore.unlock(password)
     store.set(name, value)
     console.print(f"[green]✓ Stored encrypted password for '{name}' in {SECRETS_FILE}[/]")

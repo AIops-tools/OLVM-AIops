@@ -6,7 +6,11 @@
 - Explicit legacy list/text failure carriers preserve JSON shapes while recording truthful error/unknown audit summaries and avoiding false undo records. Ordinary business lists, nested item errors and literal text remain successful.
 - Added direct and actual stdio regressions for outcome flags, audit results, a single durable intent, one execution, success boundaries and raw value compatibility. Authorization, durable-intent enforcement, budgets and undo policy are unchanged.
 
-## Unreleased
+## v0.7.5 — 2026-12-29
+
+- Add bounded `secret set --stdin` input, retain hidden prompts and legacy `--value` compatibility, and warn about command-line exposure on stderr. Reject invalid or conflicting stdin before unlocking the credential store.
+- Default current setup examples to TLS certificate verification and clarify encrypted-store scope and legacy plaintext cleanup.
+- Clarify current audit persistence boundaries and retain historical verification evidence.
 
 - Add layered PR/push CI, weekly full/compatibility runs, and full release checks with verified wheel artifacts.
 
